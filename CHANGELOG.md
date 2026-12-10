@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### 2026-12-10
+
+- docs: adopt repo-guides 4.0.0, replacing the frozen repo-docs: `Guide:` line in `CONTEXT.md`; new `AGENTS.md` (instructions template v6) pins every MUST conduct rule of the dev profile; `CLAUDE.md` is the single line `@AGENTS.md`
+
 ### 2026-11-20
 
 - docs: repo-docs wave C — redesign patch set moved to `docs/spec/2026-09-04-redesign.md` with
