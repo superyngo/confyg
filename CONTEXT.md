@@ -26,7 +26,7 @@ VCS: git
 4. [`docs/adr/README.md`](docs/adr/README.md) — why the shape is what it is.
 5. [`docs/spec/README.md`](docs/spec/README.md) — the design records.
 6. [`docs/plan/BACKLOG.md`](docs/plan/BACKLOG.md) — open work.
-7. `CHANGELOG.md` — what changed recently.
+7. `CHANGELOG.md`: the three most recent `### YYYY-MM-DD` days — what changed recently.
 
 ## Upstream
 
