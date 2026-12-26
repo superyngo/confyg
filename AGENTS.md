@@ -1,7 +1,7 @@
-<!-- repo-guides template instructions v8 @5.4.0 -->
+<!-- repo-guides template instructions v9 @5.6.1 -->
 # AGENTS — confyg
 
-Start at [CONTEXT.md](CONTEXT.md). Guide: repo-guides 5.4.0, Profile: dev.
+Start at [CONTEXT.md](CONTEXT.md). Guide: repo-guides 5.6.1, Profile: dev.
 Follow the conduct of that profile (`repo-guides` skill, references/profiles/dev.md).
 User-level instructions win a contradiction with this file, except for `conduct.no-destroy`,
 `conduct.no-secrets`, `conduct.backup-outside-git`, and `ops.remote-gate`: there the stricter applies.
@@ -23,4 +23,5 @@ User-level instructions win a contradiction with this file, except for `conduct.
 
 ## This repo
 
+- Host or cross-repo facts this repo lacks: `~/.config/repo-guides/index.md`, if it exists (`docs.host-index`).
 - No repo rules yet.

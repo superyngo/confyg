@@ -3,7 +3,7 @@
 Entry point for all documentation. Root-level files (`README.md`, `CHANGELOG.md`, `LICENSE`)
 stay here; everything else lives under `docs/`.
 
-Guide: repo-guides 5.4.0
+Guide: repo-guides 5.6.1
 Profile: dev
 VCS: git
 
@@ -16,6 +16,14 @@ VCS: git
 | [`docs/debug/`](docs/debug/README.md) | Handoff notes from investigations, with repro scripts | No — historical | Frozen once resolved; only `Status:` changes |
 | [`docs/audit/`](docs/audit/README.md) | Point-in-time sweeps for bugs, dead code, inconsistency | No — historical | Frozen once findings are addressed; only `Status:` changes |
 | `docs/tmp/` | Scratch (`*-scratch/` is gitignored) | No | Swept at each release; archived to `docs/tmp/archive/YYYY-MM.tar.gz` |
+
+## Skills
+
+### Development skills
+
+| Skill | Checked against | Date | Covers here |
+|---|---|---|---|
+| `wens-dev-principles` | unknown | — | `ui` rules: presentation layers and the touch / desktop split (ADR 0004, ADR 0006) |
 
 ## Reading order
 
